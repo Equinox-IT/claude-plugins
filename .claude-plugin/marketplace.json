@@ -21,6 +21,24 @@
         "sha": "4451eadc484d76aa860edf3289c16fcd082dcdbf"
       },
       "homepage": "https://github.com/cathrynlavery/diagram-design"
+    },
+    {
+      "name": "repoql",
+      "displayName": "RepoQL",
+      "description": "Local code and document index for agents: hybrid search, symbol-level reads and SQL over the repository. Needs the separate rql binary, installed by the user. Reviewed and approved 10 Dec 2026 - see docs/approval-record/repoql.md.",
+      "author": {
+        "name": "Clanker Gear Limited",
+        "url": "https://repoql.com"
+      },
+      "category": "development",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/RepoQL/RepoQL.git",
+        "path": "plugins/repoql",
+        "ref": "main",
+        "sha": "2c5fa93325c82b7fee02b09cdc009e7190001de7"
+      },
+      "homepage": "https://repoql.com"
     }
   ]
 }

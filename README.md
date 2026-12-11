@@ -13,6 +13,7 @@ to that file.
 | Plugin | Source | Pinned | Approved |
 |---|---|---|---|
 | `diagram-design` | [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | `4451eadc` | [record](docs/approval-record/diagram-design.md) |
+| `repoql` | [RepoQL/RepoQL](https://github.com/RepoQL/RepoQL) (`plugins/repoql`) | `2c5fa93c` | [record](docs/approval-record/repoql.md) |
 
 ## How a plugin gets in
 
