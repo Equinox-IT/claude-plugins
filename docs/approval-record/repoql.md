@@ -8,7 +8,8 @@
 | Upstream version at review | 1.7.21 |
 | Licence | MIT (Clanker Gear Limited) |
 | Reviewed | 10 December 2026 |
-| Outcome | **DRAFT - pending reviewer sign-off.** Findings below are from a read of the plugin tree; gates 06 and 07 need a named owner and a pilot |
+| Accountable owner | jeremy.white@equinox.co.nz - reviews the upstream diff before every pin bump (gate 06) |
+| Outcome | **DRAFT - pending reviewer sign-off.** Findings below are from a read of the plugin tree; gate 06 owner is named, gate 07 still needs a pilot |
 
 ## Capability surface
 
