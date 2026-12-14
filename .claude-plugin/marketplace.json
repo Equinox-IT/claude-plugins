@@ -25,7 +25,7 @@
     {
       "name": "repoql",
       "displayName": "RepoQL",
-      "description": "Local code and document index for agents: hybrid search, symbol-level reads and SQL over the repository. Needs the separate rql binary, installed by the user. Reviewed and approved 10 Dec 2026 - see docs/approval-record/repoql.md.",
+      "description": "Local code and document index for agents: hybrid search, symbol-level reads and SQL over the repository. Needs the separate rql binary, installed by the user. POC only, not approved for client work - see docs/approval-record/repoql.md.",
       "author": {
         "name": "Clanker Gear Limited",
         "url": "https://repoql.com"
